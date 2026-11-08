@@ -10,6 +10,7 @@ xpm-torch documentation
    training
    optimization
    huggingface
+   cuda
 
 Indices and tables
 ==================

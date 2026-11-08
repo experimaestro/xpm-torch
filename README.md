@@ -14,6 +14,7 @@ The full documentation is at [xpm-torch.readthedocs.io](https://xpm-torch.readth
 - [Training](https://xpm-torch.readthedocs.io/en/stable/training.html) — `Learner`, trainers, checkpointing and validation
 - [Optimization](https://xpm-torch.readthedocs.io/en/stable/optimization.html) — optimizers, schedulers and gradient hooks
 - [HuggingFace Hub](https://xpm-torch.readthedocs.io/en/stable/huggingface.html) — export actions, pushing and loading models
+- [Several CUDA versions](https://xpm-torch.readthedocs.io/en/stable/cuda.html) — `xpm-torch uv-cuda-sync`, one environment per torch build, chosen on each SLURM node
 
 ## Features
 
@@ -21,6 +22,7 @@ The full documentation is at [xpm-torch.readthedocs.io](https://xpm-torch.readth
 - **Training**: `Learner` task with checkpointing, validation listeners, and TensorBoard logging
 - **HuggingFace Hub**: Upload/download models via `ExperimaestroHFHub` (from experimaestro)
 - **Distributed training**: Lightning Fabric integration for multi-GPU/node training
+- **Several CUDA versions**: `xpm-torch uv-cuda-sync` creates one uv environment per torch build (e.g. cu126 and cu130), and experimaestro runs each job with the one matching the GPU of its node
 
 ## Installation
 
