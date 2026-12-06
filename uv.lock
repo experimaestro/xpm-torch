@@ -3564,7 +3564,7 @@ test = [
 
 [package.metadata]
 requires-dist = [
-    { name = "experimaestro", specifier = ">=2.5.2" },
+    { name = "experimaestro", specifier = ">=2.5.2,<4" },
     { name = "huggingface-hub", specifier = ">0.17" },
     { name = "lightning", specifier = ">=2.4" },
     { name = "safetensors", specifier = ">=0.4" },
@@ -3582,14 +3582,14 @@ dev = [
     { name = "sphobjinv", specifier = ">=2.4" },
 ]
 docs = [
-    { name = "experimaestro", specifier = ">=2.3" },
+    { name = "experimaestro", specifier = ">=2.3,<4" },
     { name = "sphinx", specifier = ">=6" },
     { name = "sphinx-codeautolink", specifier = ">=0.15" },
     { name = "sphinx-rtd-theme", specifier = ">=3" },
     { name = "sphobjinv", specifier = ">=2.3" },
 ]
 test = [
-    { name = "experimaestro", specifier = ">=2.3" },
+    { name = "experimaestro", specifier = ">=2.3,<4" },
     { name = "pytest", specifier = ">=8" },
     { name = "sphinx", specifier = ">=6" },
     { name = "sphinx-codeautolink", specifier = ">=0.15" },
