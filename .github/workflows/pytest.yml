@@ -14,16 +14,10 @@ concurrency:
 jobs:
   test:
     runs-on: ubuntu-latest
-    # Experimental versions (e.g. no torch wheels yet) do not fail the workflow
-    continue-on-error: ${{ matrix.experimental }}
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.11", "3.12", "3.13", "3.14"]
-        experimental: [false]
-        include:
-          - python-version: "3.15"
-            experimental: true
+        python-version: ["3.11", "3.12", "3.13", "3.14", "3.15"]
 
     steps:
       - uses: actions/checkout@v7
